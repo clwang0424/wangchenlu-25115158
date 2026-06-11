@@ -1,0 +1,5 @@
+{
+  "cause": "不可信输入最多按 128 字节读入后，经 FUN_00401120 流向 __strcpy_chk，但栈上目标 local_a8 的对象大小参数仅为 16 字节。",
+  "location": "FUN_00401264（00401264）",
+  "vuln_type": "stack_buffer_overflow"
+}
